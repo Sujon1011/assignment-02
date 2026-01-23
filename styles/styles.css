@@ -537,4 +537,54 @@ hr {
     border-radius: 24px;
 }
 
+#features {
+    padding: 40px 20px;
+}
+
+.episods-heading {
+    font-size: 2rem;
+}
+
+.features-container {
+    width: 100%;
+}
+
+.features-card {
+    padding-top: 24px;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 2.5rem;
+    width: 100%;
+    justify-items: center;
+}
+
+.features-info {
+    width: 100%;
+}
+
+.host {
+    padding-top: 60px;
+}
+
+
+.host-info {
+    flex-direction: column;
+    text-align: center;
+}
+
+.host-social{
+    justify-content: center;
+}
+
+
+.footer-container {
+    padding: 40px 20px;
+}
+
+.footer-icon{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: auto 92.5px;
+}
+
 }
